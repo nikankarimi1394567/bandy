@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f7f2" />
+    <meta name="description" content="مجموعه‌ای از بازی‌های فکری و آرکید برای همه" />
+    <title>بازی‌خانه | بازی‌های فکری و آرکید</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#" id="brand-home" aria-label="خانه">
+          <span class="brand-icon">ب</span><span data-i18n="brand">بازی‌خانه</span>
+        </a>
+        <nav class="breadcrumb" id="breadcrumb" aria-label="مسیر"></nav>
+        <div class="top-actions">
+          <button class="icon-button" id="theme-toggle" title="تغییر پوسته" aria-label="تغییر پوسته">☼</button>
+          <button class="language-button" id="language-toggle">EN</button>
+        </div>
+      </header>
+      <main id="app" tabindex="-1"></main>
+      <footer class="footer"><span data-i18n="footer">ساخته‌شده برای لحظه‌های بازی</span><span class="footer-dot">●</span><span>© <span id="copyright-year"></span></span></footer>
+    </div>
+    <div id="dialog-root"></div>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
